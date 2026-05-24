@@ -1,0 +1,35 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.pdb
+*.log
+.vs/
+*.DotSettings.user
+
+# Node / Angular (client)
+client/node_modules/
+client/dist/
+client/.angular/
+client/coverage/
+client/npm-debug.log
+client/yarn-error.log
+
+# IDE
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets (never commit)
+.env
+.env.*
+appsettings.*.local.json
+**/secrets.json
